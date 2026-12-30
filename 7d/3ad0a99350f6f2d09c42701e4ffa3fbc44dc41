@@ -1,0 +1,66 @@
+.gitignore
+  h_983174d87ef226 1-7
+LICENSE
+  h_983174d87ef226 1-21
+README.md
+  h_983174d87ef226 1-150
+README_EN.md
+  h_983174d87ef226 1-147
+docs/EVALUATION_SPEC.md
+  h_983174d87ef226 1-70
+docs/suites/soe-logistics-benchmark-v1.json
+  h_983174d87ef226 1-1683
+index.html
+  h_983174d87ef226 1-22
+package.json
+  h_983174d87ef226 1-25
+pnpm-lock.yaml
+  h_983174d87ef226 1-1155
+src/App.tsx
+  h_983174d87ef226 1-570
+src/components/AddCaseDialog.tsx
+  h_983174d87ef226 1-385
+src/components/BatchRunnerView.tsx
+  h_983174d87ef226 1-859
+src/components/CaseDetailDialog.tsx
+  h_983174d87ef226 1-409
+src/components/EvalMatrixView.tsx
+  h_983174d87ef226 1-521
+src/components/EvalReportView.tsx
+  h_983174d87ef226 1-643
+src/components/ProductSpecView.tsx
+  h_983174d87ef226 1-214
+src/data/dimensions.ts
+  h_983174d87ef226 1-96
+src/data/logisticsCases.ts
+  h_983174d87ef226 1-1206
+src/data/productSpec.ts
+  h_983174d87ef226 1-133
+src/engine/evaluator.ts
+  h_983174d87ef226 1-1079
+src/main.tsx
+  h_983174d87ef226 1-11
+src/styles/global.css
+  h_983174d87ef226 1-1381
+src/styles/tokens.css
+  h_983174d87ef226 1-56
+src/types/eval.ts
+  h_983174d87ef226 1-262
+src/utils/exporters.ts
+  h_983174d87ef226 1-193
+tsconfig.json
+  h_983174d87ef226 1-20
+vite.config.ts
+  h_983174d87ef226 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7d3ad0a99350f6f2d09c42701e4ffa3fbc44dc41",
+  "prompts": {},
+  "humans": {
+    "h_983174d87ef226": {
+      "author": "fangli <fangli@autohome.com.cn>"
+    }
+  }
+}
