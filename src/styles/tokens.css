@@ -1,0 +1,56 @@
+/* LogiEval · 智运评测台 Design Tokens
+ * Palette: Precision Maritime & Freight Control Ledger (Blue · White · Orange)
+ */
+
+:root {
+  /* Core Blue · White · Orange Tokens */
+  --brand-navy: #0b3b8c;
+  --brand-navy-deep: #072252;
+  --brand-navy-hover: #093074;
+  --brand-blue-soft: #eaf1fb;
+  --brand-blue-border: #c5d7f2;
+
+  --surface-canvas: #f4f7fb;
+  --surface-paper: #ffffff;
+  --surface-subtle: #f8fafd;
+
+  --signal-orange: #ea580c;
+  --signal-orange-hover: #c2410c;
+  --signal-orange-soft: #fff3eb;
+  --signal-orange-border: #fdba8c;
+
+  /* Ink & Rules */
+  --ink-primary: #0f1f3d;
+  --ink-secondary: #435570;
+  --ink-muted: #64748b;
+  --border-hairline: #d8e2ee;
+  --border-strong: #b8c7dc;
+
+  /* Functional Evaluation States */
+  --state-pass: #0f766e;
+  --state-pass-bg: #ecfdf5;
+  --state-pass-border: #99f6e4;
+
+  --state-fail: #be123c;
+  --state-fail-bg: #fff1f2;
+  --state-fail-border: #fecdd3;
+
+  --state-warn: #c2410c;
+  --state-warn-bg: #fff7ed;
+  --state-warn-border: #fed7aa;
+
+  /* Typography */
+  --font-sans: 'IBM Plex Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, monospace;
+
+  /* Geometry — disciplined industrial ledger */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+
+  /* Elevation — flat blueprint rules with minimal modal lift */
+  --shadow-dialog: 0 20px 50px rgb(7 34 82 / 0.22);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgb(11 59 140 / 0.28);
+}
